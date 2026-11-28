@@ -128,7 +128,7 @@ export const products: Product[] = [
     group: "Pastries",
     category: "bakery",
     price: 20,
-    image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&h=600&fit=crop",
+    image: "https://www.bakenshake.in/web_components/images/product_images/370.jpg",
   },
   {
     id: "toast-rusk",
@@ -137,7 +137,7 @@ export const products: Product[] = [
     group: "Bakery",
     category: "bakery",
     price: 60,
-    image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&h=600&fit=crop",
+    image: "https://www.mambon.in/cdn/shop/products/WhatsApp-Image-2020-07-12-at-2.11.01-PM-e1594678619404_grande.jpg?v=1605974357",
   },
   {
     id: "coca-cola",
@@ -207,7 +207,7 @@ export const products: Product[] = [
     group: "Pan",
     category: "pan",
     price: 50,
-    image: "https://images.unsplash.com/photo-1599599810694-e5ac2a7bac6d?w=600&h=600&fit=crop",
+    image: "https://c.ndtvimg.com/2023-04/8r43pee_paan_625x300_05_April_23.jpg?im=FaceCrop",
   },
   {
     id: "kurkure",
