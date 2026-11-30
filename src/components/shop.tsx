@@ -48,6 +48,7 @@ export function Header() {
     setIsDark(nextIsDark);
   };
 
+  
   return (
     <header className="sticky top-0 z-40 border-b border-border/80 bg-background/90 shadow-soft backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4">
